@@ -1,0 +1,20 @@
+# 全局配置：所有入口脚本都会读取
+chunk:
+  size: 800        # 每个分块的最大字符数
+  overlap: 120     # 相邻分块的重叠字符数
+
+retrieval:
+  top_k: 5
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  eval: data/eval
+  artifacts: artifacts
+
+llm:
+  provider: ollama
+  model: qwen2.5:7b
+  host: http://127.0.0.1:11434
+  temperature: 0.2

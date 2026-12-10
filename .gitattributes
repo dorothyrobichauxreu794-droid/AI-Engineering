@@ -1,0 +1,17 @@
+# 统一换行符：仓库内一律 LF，避免 Windows/macOS 互相污染
+* text=auto eol=lf
+
+# Windows 脚本保留 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制文件不做换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.joblib binary
+*.npy binary
+*.pt binary
+*.gguf binary
